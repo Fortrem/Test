@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    background: #171421;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    margin: 0;
+}
+
+.coin-box {
+    margin-top: 10px;
+    font-size: 24px;
+    color: gold;
+}
+
+main {
+    max-width: 1300px;
+    margin: auto;
+    padding: 20px;
+}
+
+.active-dino {
+    text-align: center;
+}
+
+.main-dino {
+    font-size: 120px;
+    margin: 20px 0;
+    transition: 0.1s;
+}
+
+.main-dino.clicked {
+    transform: scale(1.15);
+}
+
+button {
+    padding: 15px 25px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.collection {
+    margin-top: 50px;
+}
+
+.dino-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 15px;
+}
+
+.dino-card {
+    background: #2a2438;
+    padding: 15px;
+    border-radius: 12px;
+    border: 2px solid #444;
+}
+
+.dino-card:hover {
+    transform: translateY(-4px);
+}
+
+.mystery {
+    background: #111;
+    border: 2px dashed purple;
+}
